@@ -60,6 +60,7 @@ coverage.xml
 .hypothesis/
 .pytest_cache/
 cover/
+coverage/
 
 # Translations
 *.mo
@@ -149,7 +150,56 @@ dmypy.json
 # Cython debug symbols
 cython_debug/
 
-# NPM
+# Node.js
+node_modules/
 npm-debug.log*
-node_modules
-static/
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+# Lock files should generally be committed, but removing them from ignore just in case
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Directories
+dist/
+out/
+build/
+.next/
+.nuxt/
+.vuepress/dist
+.serverless/
+.fusebox/
+.dynamodb/
+.docusaurus/
+.cache
+# Dependency directories
+jspm_packages/
+web_modules/
+# TypeScript
+*.tsbuildinfo
+# Optional npm cache directory
+.npm
+# Optional eslint cache
+.eslintcache
+# Optional REPL history
+.node_repl_history
+# Output of 'npm pack'
+*.tgz
+# Yarn Integrity file
+.yarn-integrity
+# dotenv environment variables file
+.env
+.env.test
+.env.production
+# Parcel-bundler cache
+.cache/
+# Next.js build output
+.next/
+# Nuxt.js build / generate output
+.nuxt/
+dist/
+# Gatsby files
+.cache/
+# Commenting out static/ as it might be project specific content
+# static/
